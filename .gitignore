@@ -2,7 +2,7 @@
 /BUILD*
 /build*
 
-# Ingore build files
+# Ignore build files
 *.o
 *.a
 *.so
