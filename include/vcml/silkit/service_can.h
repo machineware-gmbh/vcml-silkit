@@ -57,7 +57,7 @@ public:
 
     template <typename T>
     void connect(T& device) {
-        can_tx.bind(device.eth_rx);
+        can_tx.bind(device.can_rx);
         device.can_tx.bind(can_rx);
     }
 };
