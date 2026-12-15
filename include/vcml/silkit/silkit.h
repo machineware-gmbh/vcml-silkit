@@ -31,6 +31,13 @@ class ICanController;
 
 } // namespace Can
 
+namespace PubSub {
+
+class IDataPublisher;
+class IDataSubscriber;
+
+} // namespace PubSub
+
 namespace Orchestration {
 
 class ILifecycleService;

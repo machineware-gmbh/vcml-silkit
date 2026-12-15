@@ -15,6 +15,7 @@
 #include "vcml/silkit/service.h"
 #include "vcml/silkit/service_eth.h"
 #include "vcml/silkit/service_can.h"
+#include "vcml/silkit/service_gpio.h"
 #include "vcml/silkit/version.h"
 
 #endif
