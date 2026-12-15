@@ -11,6 +11,8 @@
 #ifndef VCML_SILKIT_SILKIT_H
 #define VCML_SILKIT_SILKIT_H
 
+#include <cstdint>
+
 // NOLINTBEGIN(readability-identifier-naming)
 namespace SilKit {
 
